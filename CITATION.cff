@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite the following paper."
+title: "Prevalence of Physical Abuse by Caregivers Toward Infants Aged 0–24 Months: A Systematic Review and Meta-Analysis"
+authors:
+  - family-names: "Keeney"
+    given-names: "Cora L."
+  - family-names: "Fairbrother"
+    given-names: "Nichole"
+  - family-names: "Kitchin"
+    given-names: "Vanessa"
+  - family-names: "Stagg"
+    given-names: "Bryn"
+  - family-names: "Fawcett"
+    given-names: "Emily J."
+  - family-names: "Vaziri"
+    given-names: "Azadeh"
+  - family-names: "Xu"
+    given-names: "Catherine"
+  - family-names: "Lahey"
+    given-names: "Chelsea A."
+  - family-names: "Fawcett"
+    given-names: "Jonathan M."
+abstract: "This repository contains the data and analysis code for a global systematic review and Bayesian meta-analysis estimating the prevalence of caregiver-perpetrated physical abuse toward infants aged 0–24 months."
+keywords:
+  - infant abuse
+  - child maltreatment
+  - prevalence
+  - Bayesian meta-analysis
+  - systematic review
+url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5335702"
+license: "CC-BY-NC-4.0"
+version: "1.0.0"
